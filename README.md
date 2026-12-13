@@ -109,3 +109,70 @@ Hello! I'm **Kefale Gedefaw**, a passionate software developer specializing in f
 ### 💡 "Keep Learning, Keep Building, Keep Growing!"
 
 </div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![Kefale's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kefta19&theme=github-compact&hide_border=true)](https://github.com/kefta19)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/kefta19/kefta19/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+## 🎯 Current Learning Goals
+
+- Building RESTful APIs with ASP.NET Core (.NET).
+- Developing modern applications with Next.js, React, and Angular.
+- Improving PHP and backend development skills.
+- Learning mobile and desktop application development.
+- Database design, management, and optimization.
+- Exploring new programming languages and emerging technologies.
+- Improving software architecture and writing clean code.
+- Docker, application deployment, and cloud technologies.
+- Improving teamwork and collaborative software development.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/kefta19">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=firefox&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+💡 **Building ideas into reality, one line of code at a time.**
+
+</div>
+
